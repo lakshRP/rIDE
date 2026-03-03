@@ -1,0 +1,67 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Optional, but highly recommended for consistent width/height calculations */
+}
+
+/* Also specifically target html and body for full-screen coverage */
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: Tahoma, sans-serif;
+}
+#TabBar{
+  background-color: rgb(47, 47, 47);
+}
+#SideBar{
+  background-color: rgb(51, 51, 51)
+}
+#NavBar{
+  background-color: rgb(102, 102, 156);
+}
+.TabButton{
+  all: unset;
+  /* Re-apply desired styles */
+  cursor: pointer; /* restores the pointer cursor behavior */
+  /* Add your custom styles here */
+  background-color: rgba(255, 255, 255, 0.1);
+  font-size: 12px;
+  padding: 0px 5px 0px;
+  height: 100%;
+  border-style: solid;
+  color:rgb(189, 189, 189);
+  border-color: rgb(rgb(219, 219, 255));
+  border-right-width: 0.5px;
+  border-left-width: 0.5px;
+  border-top-width: 0px;
+  border-bottom-width: 0px;
+  border-radius: "0"
+}
+.SettingButtons{
+  all: unset;
+  /* Re-apply desired styles */
+  cursor: pointer; /* restores the pointer cursor behavior */
+  /* Add your custom styles here */
+  background-color: rgba(255, 255, 255, 0);
+  color: rgb(215, 215, 215);
+  font-size: 12px;
+  padding: 0px 5px 0px;
+  height: 100%;
+  border-style: none;
+  
+  border-radius: "0"
+}
+.TabCloseButton{
+  all: unset;
+  /* Re-apply desired styles */
+  cursor: pointer; /* restores the pointer cursor behavior */
+  /* Add your custom styles here */
+  background-color: rgba(255, 255, 255, 0);
+  font-size: 12px;
+  padding: 0px 5px 0px;
+  height: 100%;
+  border-style: none;
+  
+  border-radius: "0"
+}
